@@ -1,0 +1,275 @@
+/* 
+   Talis Master Theme: Modern Matte Minimalism
+   Inspired by Cursor, Raycast, and Linear.
+*/
+
+QWidget {
+    background-color: transparent;
+    color: #8FABB8; /* Muted gray-blue text */
+    font-family: "Geist", "Geist Regular", "Inter", sans-serif;
+    font-size: 14px;
+    padding-bottom: 1px;
+}
+
+QMainWindow, #MainShell {
+    background-color: #0B0F14; /* Deep Matte Dark */
+}
+
+/* 1. Header Area */
+#TopBar {
+    background-color: transparent;
+    border-bottom: 1px solid rgba(255, 255, 255, 5);
+}
+
+#AppTitle {
+    font-family: "Geist SemiBold";
+    font-size: 16px;
+    color: #F4F7FA;
+    letter-spacing: 0.5px;
+}
+
+#StateLabel {
+    font-family: "Geist Mono";
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #4C7DFF;
+    background-color: rgba(76, 125, 255, 12);
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+/* 2. Compact Sidebar */
+#Sidebar {
+    background-color: #111821;
+    border-right: 1px solid rgba(255, 255, 255, 5);
+}
+
+#SidebarBtn {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    margin: 2px 10px;
+    color: #8FABB8;
+    background: transparent;
+    text-align: left;
+    font-size: 13px;
+    font-family: "Geist Regular";
+}
+
+#SidebarBtn:hover {
+    background-color: rgba(255, 255, 255, 5);
+    color: #F4F7FA;
+}
+
+#SidebarBtn[active="true"] {
+    color: #F4F7FA;
+    background-color: rgba(255, 255, 255, 8);
+    font-family: "Geist Medium";
+}
+
+/* 🟢 Matte Monochrome Window Controls */
+#WindowControl, #OverlayControl {
+    background-color: transparent;
+    border: 1px solid rgba(255, 255, 255, 8);
+    border-radius: 6px;
+    color: rgba(143, 171, 184, 0.6);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#WindowControl:hover, #SidebarBtn[active="true"] {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #1A2533, stop:1 transparent);
+    color: white;
+    border-left: 2px solid #4C7DFF;
+}
+
+/* 🟢 Settings & Logs Styling */
+#LogConsole {
+    background-color: #05070A;
+    border: 1px solid #182330;
+    border-radius: 8px;
+    color: #A0B0C0;
+    font-family: "Geist Mono";
+    font-size: 12px;
+    padding: 10px;
+}
+
+QCheckBox {
+    color: #8FABB8;
+    spacing: 12px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    background: #111821;
+    border: 1px solid #182330;
+    border-radius: 4px;
+}
+
+QCheckBox::indicator:checked {
+    background: #4C7DFF;
+    border-color: #61D6FF;
+}
+
+QComboBox, QSlider {
+    background: #111821;
+    color: white;
+    padding: 4px;
+    border: 1px solid #182330;
+}
+
+QLabel {
+    color: #8FABB8;
+}
+
+QPushButton {
+    background: #111821;
+    border: 1px solid #182330;
+    color: white;
+    border-radius: 6px;
+    padding: 6px 12px 8px 12px;
+}
+
+QPushButton:hover {
+    background: #182330;
+    border-color: #4C7DFF;
+}
+
+/* 🟢 Activity & Automations Styling */
+#ActivityContainer {
+    border: none;
+    background: transparent;
+}
+
+#ActivityItem {
+    background: #111821;
+    border: 1px solid #182330;
+    border-radius: 8px;
+    padding: 8px 12px;
+}
+
+#AutomationCard {
+    background: #111821;
+    border: 1px solid #182330;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+#AutomationCard:hover {
+    border-color: #4C7DFF;
+    background: #151D28;
+}
+
+#ActionTitle {
+    color: #F4F7FA;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#ActionText {
+    color: #8FABB8;
+    font-size: 12px;
+}
+
+QScrollBar:vertical {
+    border: none;
+    background: #0B0F14;
+    width: 6px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: #182330;
+    min-height: 20px;
+    border-radius: 3px;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+#WindowControl:hover, #OverlayControl:hover {
+    background-color: rgba(255, 255, 255, 8);
+    color: #F4F7FA;
+    border: 1px solid rgba(255, 255, 255, 20);
+}
+
+#WindowControl[text="✕"]:hover, #OverlayControl[text="✕"]:hover {
+    background-color: rgba(255, 76, 76, 40);
+    color: #FFDEDE;
+}
+
+/* 3. Center Dashboard */
+#CenterArea {
+    background-color: transparent;
+}
+
+#TranscriptLabel {
+    color: #E0E0E0;
+    font-size: 15px;
+    font-family: 'Geist';
+    padding-bottom: 5px;
+}
+
+#StatusIndicator {
+    font-family: 'Geist Medium', 'Geist Mono', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    color: #666666;
+    letter-spacing: 1px;
+    padding: 4px 8px 6px 8px;
+    border-radius: 4px;
+}
+
+/* 4. Recent Actions List */
+#ActionContainer {
+    background-color: #111821;
+    border: 1px solid rgba(255, 255, 255, 5);
+    border-radius: 12px;
+}
+
+.ActionItem {
+    padding: 12px 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 3);
+}
+
+.ActionText {
+    font-family: "Geist Mono", "Geist Regular";
+    font-size: 11px;
+    color: rgba(143, 171, 184, 0.7);
+    padding-bottom: 2px;
+}
+
+.ActionTitle {
+    font-family: "Geist Medium", "Geist Regular";
+    font-size: 13px;
+    color: #F4F7FA;
+    padding-bottom: 2px;
+}
+
+#StatusText {
+    font-size: 11px;
+    font-family: "Geist SemiBold", "Geist Mono", "Geist Regular";
+    color: rgba(220, 230, 240, 0.8);
+    background: transparent;
+    padding-bottom: 3px;
+}
+
+#InterruptBtn {
+    background-color: rgba(255, 60, 60, 0.08);
+    border: 1px solid rgba(255, 60, 60, 0.25);
+    border-radius: 6px;
+    color: rgba(255, 120, 120, 0.8);
+    font-size: 14px;
+}
+
+#InterruptBtn:hover {
+    background-color: rgba(255, 60, 60, 0.22);
+    border-color: rgba(255, 60, 60, 0.6);
+    color: #FF6060;
+}
+
+#InterruptBtn:pressed {
+    background-color: rgba(255, 60, 60, 0.4);
+}
